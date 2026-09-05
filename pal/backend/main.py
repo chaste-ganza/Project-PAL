@@ -9,6 +9,8 @@ from routes.respond import router as respond_router
 from routes.speak import router as speak_router
 from routes.transcribe import router as transcribe_router
 
+import utils.transport
+import utils.session
 app = FastAPI()
 
 app.add_middleware(
